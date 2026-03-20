@@ -1,0 +1,307 @@
+@font-face {
+    font-family: 'Open Sans';
+    src: url(font.ttf);
+}
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans";
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+a:any-link {
+    text-decoration: none;
+}
+
+.projekti-banneri {
+background-color: blanchedalmond;
+
+}
+
+.sivun-ylapalkki {
+    display: flex;
+    flex-direction: row;
+    padding: ;
+    background-color: #000000;
+    color: #FFF;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    font-size: 25px;
+    gap: 126px;
+}
+
+.sivun-ylapalkki__help-center-kohta {
+display: flex;
+flex-direction: row;
+
+
+}
+
+
+
+.sivun-ylapalkki__ylarivi {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+
+.sivun-ylapalkki__ylarivi__logo {
+    display: flex;
+    flex-direction: row;
+
+}
+
+.sivun-ylapalkki__haku-pyynto-kirjaudu-osio {
+
+display: flex;
+flex-direction: row;
+gap: 15px;
+
+
+}
+
+
+.sivun-ylapalkki__ylarivi__haku {
+    display: flex;
+    flex-direction: row;
+    border: none;
+    align-items: center;
+    width: 180px;
+    height: 44px;
+
+}
+
+.pyynto-nappi {
+    display: flex;
+    flex-direction: row;
+    font-family: "Open Sans";
+    font-size: 25px;
+    border: solid 1px;
+    padding: 0 7px;
+
+}
+
+.kirjaudu-nappi {
+    display: flex;
+    flex-direction: row;
+    border: none;
+    font-family: "Open Sans";
+    font-size: 25px;
+    border: solid 1px;
+    background-color: #4C5FD5;
+    border-color: #4C5FD5;
+    padding: 1px 20px;
+
+
+}
+
+.kirjaudu-nappi:hover {
+
+    background-color: white;
+    color: black;
+}
+
+
+.sivun-sisalto {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.sivun-sisalto__violetti-osio {
+    display: flex;
+    flex-direction: column;
+    background-color: #DADBF1;
+    padding: 120px 0px;
+    font-size: 50px;
+
+}
+
+.sivun-sisalto__violetti-osio__teksti {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+.sivun-sisalto__violetti-osio__teksti__haku {
+    display: flex;
+    flex-direction: row;
+    border: none;
+    align-items: center;
+}
+
+.sivun-sisalto__violetti-osio__haku-osio__teksti {
+    text-align: center;
+}
+
+.sivun-sisalto__violetti-osio__haku-osio__palkki {
+    display: flex;
+    justify-content: center;
+}
+
+.sivun-sisalto__violetti-osio__haku-osio__palkki input {
+    width: 200px;
+    height: 20;
+    padding: 15 280px;
+}
+
+.laatikko-rivit {
+    display: flex;
+    flex-direction: column;
+    background-color: #FFF;
+    padding: 95px;
+    gap: 50px;
+
+}
+
+.laatikko-rivit__rivi {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 100%;
+    min-width: 100%;
+
+}
+
+.laatikko {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    gap: 15px;
+}
+
+.laatikko__kuva {
+    display: flex;
+    flex-direction: column;
+    height: 60px;
+
+}
+
+.laatikko__tekstit {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.laatikko__otsikko {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.laatikko__sisalto {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.laatikko__teksti {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.laatikko__linkki {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.sivun-alapalkki {
+    display: flex;
+    flex-direction: row;
+    color: white;
+    background-color: black;
+}
+
+.sivun-alalaatikot {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+
+}
+
+.alempi-laatikko {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 120px 0;
+
+}
+
+.alempi-laatikko__otsikko {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.alempi-laatikko__linkit {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    text-decoration: none;
+
+}
+
+.alempi-laatikko__linkit__linkki:hover {
+    text-decoration: underline;
+
+}
+
+
+.sivun-alapalkki a:any-link {
+    color: white;
+}
+
+.alempi-laatikko__mini-osio {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.copyright-osio {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-end;
+
+}
+
+.copyright-osio__kuva {
+    display: flex;
+    flex-direction: column;
+    height: 40px;
+    padding-right: 170px;
+
+}
+
+.copyright-osio__tekstit {
+    display: flex;
+    flex-direction: column;
+
+}
